@@ -29,9 +29,9 @@ Soy **Kevin Daniel Izurieta Freire**, Ingeniero de Software por la **Universidad
   <!-- Frontend -->
   <img src="https://skillicons.dev/icons?i=angular,react,html,css,sass,tailwind" /><br/>
   <!-- Backend y datos -->
-  <img src="https://skillicons.dev/icons?i=fastapi,dotnet,nestjs,nodejs,postgres,supabase,firebase" /><br/>
+  <img src="https://skillicons.dev/icons?i=fastapi,dotnet,nestjs,nodejs,postgres,mysql,supabase,firebase" /><br/>
   <!-- Móvil y herramientas -->
-  <img src="https://skillicons.dev/icons?i=ionic,flutter,git,github,linux,vercel,docker" />
+  <img src="https://skillicons.dev/icons?i=ionic,flutter,git,github,githubactions,docker,jenkins,linux,vercel" />
 </p>
 
 ---
@@ -43,6 +43,8 @@ Soy **Kevin Daniel Izurieta Freire**, Ingeniero de Software por la **Universidad
 | 🛡️ **Sistema de Seguridad Inteligente Sisa** (tesis) · [IA](https://github.com/DanielXIzurietaXFreire/IAS-MICRO-SERVICIO-IA) · [API](https://github.com/DanielXIzurietaXFreire/IAS-BACK-END) · [Web](https://github.com/DanielXIzurietaXFreire/IAS-FRONT-END) | Detección de amenazas en cámaras IP con un modelo YOLOv8 propio (armas, rostro cubierto, intrusos fuera de horario) y alertas en tiempo real. 99 pruebas automatizadas. | Python, YOLOv8, ASP.NET Core, SignalR, Angular, Supabase |
 | 🏋️ **Xtreme Gym** (freelance) · [Web](https://github.com/DanielXIzurietaXFreire/xtreme-cdla) · [App](https://github.com/DanielXIzurietaXFreire/xtreme-app) · [API](https://github.com/DanielXIzurietaXFreire/xtreme-back) | Panel administrativo con control de ingreso por reconocimiento facial y app móvil con códigos de acceso de uso único. | Angular, face-api.js, Ionic, Capacitor, NestJS, Supabase |
 | ⚽ **[Predicción de fútbol con IA](https://github.com/DanielXIzurietaXFreire/IA-Fut)** | API con un modelo Random Forest y ratings Elo entrenado con datos históricos de partidos. | Python, FastAPI, scikit-learn, pandas |
+| 🚗 **Alquiler de vehículos** (académico) · [API](https://github.com/DanielXIzurietaXFreire/back) · [Web](https://github.com/DanielXIzurietaXFreire/front) | Reservas, devoluciones, facturación, mantenimiento de flota y reportes, con autenticación JWT y pagos en línea. | NestJS, TypeORM, MySQL, Stripe, Angular Material |
+| 🔏 **[Gestión documental con firma digital](https://github.com/DanielXIzurietaXFreire/Seguridad-Front)** (académico) | Verificación de firmas digitales en PDF, auditoría de archivos y control de acceso por roles. | React, TypeScript, JWT, Tailwind CSS |
 | 📦 **[StockMaster](https://github.com/DanielXIzurietaXFreire/StockMaster)** | App móvil de inventario con autenticación, CRUD y sincronización en tiempo real. | Angular, Ionic, Capacitor, Firebase |
 | 🌐 **[Portafolio web](https://github.com/DanielXIzurietaXFreire/PortafolioWeb)** | Mi portafolio personal, desplegado en Vercel. | HTML, CSS |
 
